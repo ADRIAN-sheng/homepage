@@ -62,6 +62,7 @@ const UPLOAD_FILES = [
   "js/content.js",
   "js/app.js",
   "契合度测试.html",
+  "Personalities.png",
   "deploy-github.cjs",
   "server.cjs",
   "smoke-test.cjs",
@@ -175,5 +176,8 @@ async function main() {
 
 main().catch(function (e) {
   console.error("[X] 部署失败：" + e.message);
+  if (/401|Bad credentials/i.test(e.message)) {
+    console.error("    → Token 可能已过期或失效。请重新生成 PAT 并覆盖 .deploy-token，详见 维护日志.md。");
+  }
   process.exit(1);
 });
