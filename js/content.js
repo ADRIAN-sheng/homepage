@@ -48,7 +48,6 @@ window.SITE_CONTENT = {
               type: "kv",
               items: [
                 { k: "出生", v: "2002-09-22" },
-                { k: "MBTI", v: "ENTJ-A" },
                 { k: "城市", v: "沈阳，长期定居" },
                 { k: "学历", v: "本科 MIS + IST · 研究生 BA AI" },
                 { k: "工作内容", v: "分析 / 数据库 / 大模型算法" },
@@ -63,6 +62,15 @@ window.SITE_CONTENT = {
         {
           title: "性格特点",
           blocks: [
+            {
+              type: "text",
+              text: "**MBTI：ENTJ-A**"
+            },
+            {
+              type: "image",
+              url: "Personalities.png",
+              caption: "16Personalities · 人格特征"
+            },
             {
               type: "list",
               items: [
